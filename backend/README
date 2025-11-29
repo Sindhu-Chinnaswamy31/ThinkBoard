@@ -1,0 +1,62 @@
+# initialize node
+npm init -y
+
+# insatal  express
+npm i express/npm i express@4.18.2
+
+remove type : common.js / reassign to module (better remove)
+change import way
+import express from "express";
+            to
+const express = require("express");
+
+
+#change scripts in package.json
+"scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+
+  to 
+
+"scripts": {  
+    "dev": "node server.js"
+  }
+
+
+#install the restart package nodemon
+npm i -g nodemon/npm i nodemon@2.0.20/npm i nodemon -D (dev depandency) (-g global install)
+
+#change scripts in package.json
+"dev": "nodemon server.js"
+
+"start": "node server.js"// production
+
+
+db deatils
+
+pasowrd : u59XUkF9ywpH1LlW
+
+link : mongodb+srv://oceansindhu_db_user:u59XUkF9ywpH1LlW@cluster0.mfv1buu.mongodb.net/?appName=Cluster0
+
+
+insted of mangodb
+npm install mongodb
+
+use mangoose
+
+#install mongoose
+npm i mongoose
+
+#inastall dotenv
+npm i dotenv
+
+
+##create upstash account
+sindhucswamy@gmail.com
+Krishna@210728
+
+##install upstash
+npm i @upstash/ratelimit@2.0.5 @upstash/redis@1.34.9
+
+# add cors
+npm i cors
